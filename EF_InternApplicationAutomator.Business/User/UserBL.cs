@@ -1,16 +1,10 @@
 ﻿using EF_InternApplicationAutomator.DataAccess;
-using EF_InternApplicationAutomator.DataAccess.Intern;
 using EF_InternApplicationAutomator.DataAccess.User;
 using Microsoft.EntityFrameworkCore;
 using Shared;
 using Shared.Common;
-using Shared.Intern;
 using Shared.User;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+
 
 namespace EF_InternApplicationAutomator.Business.User
 {
