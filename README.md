@@ -138,5 +138,5 @@ npm install
 
 **İbrahim Ağrü**
 
-- GitHub: [@ibrahimAgrud-2](https://github.com/ibrahimAgrud-2)
-- LinkedIn: [İbrahim Ağrü](https://linkedin.com/in/ibrahimagrud34/)
+- GitHub: [@ibrahim Agrud](https://github.com/ibrahimAgrud-2)
+- LinkedIn: [İbrahim Agrud](www.linkedin.com/in/ibrahimagrud)
